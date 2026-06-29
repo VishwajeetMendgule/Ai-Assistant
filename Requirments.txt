@@ -1,0 +1,8 @@
+speechrecognition
+pyttsx3
+requests
+pywhatkit
+groq
+beautifulsoup4
+googlesearch-python
+pyaudio
